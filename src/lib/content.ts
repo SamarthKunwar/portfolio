@@ -222,7 +222,7 @@ const en: Dict = {
     footerBuilt: "Built with Next.js & Tailwind CSS.",
   },
   hero: {
-    status: "Open to working-student roles & internships",
+    status: "Open to internships",
     role: "CS student & software developer",
     roles: [
       "software developer",
@@ -241,7 +241,7 @@ const en: Dict = {
       "I'm a Computer Science student in my fifth semester at Hochschule Kaiserslautern, and I'm happiest building something end to end: the database, the backend, the interface, and the moment it goes live. Two things pull at me about equally, full-stack applications and AI tools, and my favourite projects are the ones where both show up.",
       "I've been writing code for about five years. The theory (algorithms, systems, the maths underneath) I picked up at Universität des Saarlandes; the habit of actually finishing and shipping things came after I moved to Kaiserslautern and started taking projects all the way to done. Somewhere in there it stopped feeling like coursework and started feeling like the thing I want to do.",
       "On the software side I've taken a Java, Spring Boot and React marketplace from prototype to a Kubernetes cluster with a real CI/CD pipeline, and written a handful of REST APIs from scratch. On the AI side I build with LLMs, RAG and semantic search (FAISS, Sentence-Transformers, local models through Ollama) and wire them into things that hold up outside a notebook. When a new tool or paper lands, I usually have a small version of it running by the weekend.",
-      "I lean on AI coding agents (Claude Code, Copilot, ChatGPT) every day to get from an idea to a working prototype fast. I do my best work with a clear goal and room to figure out the how, I pick up new tech quickly, and I'm looking for a working-student role or internship where I can build real things next to people who have shipped more than I have.",
+      "I lean on AI coding agents (Claude Code, Copilot, ChatGPT) every day to get from an idea to a working prototype fast. I do my best work with a clear goal and room to figure out the how, I pick up new tech quickly, and I'm looking for an internship where I can build real things next to people who have shipped more than I have.",
       "Away from the keyboard I play a lot of chess, get outside as much as I can hiking, and unwind with gaming and music. It is how I think things through and come back to the screen with a clearer head.",
     ],
     facts: [
@@ -486,7 +486,7 @@ const en: Dict = {
   contact: {
     heading: "Get in touch",
     blurb:
-      "Have a working-student role, an internship, or a project in mind? Email me and I'll usually reply within a couple of days.",
+      "Have an internship or a project in mind? Email me and I'll usually reply within a couple of days.",
   },
 };
 
@@ -528,7 +528,7 @@ const de: Dict = {
     footerBuilt: "Erstellt mit Next.js & Tailwind CSS.",
   },
   hero: {
-    status: "Offen für Werkstudentenstellen & Praktika",
+    status: "Offen für Praktika",
     role: "Informatikstudent & Softwareentwickler",
     roles: [
       "Softwareentwickler",
@@ -547,7 +547,7 @@ const de: Dict = {
       "Ich studiere Informatik im fünften Semester an der Hochschule Kaiserslautern, und am glücklichsten bin ich, wenn ich etwas von Anfang bis Ende baue: Datenbank, Backend, Oberfläche und den Moment, in dem es online geht. Zwei Dinge reizen mich ungefähr gleich stark, Full-Stack-Anwendungen und KI-Tools, und meine liebsten Projekte sind die, in denen beides vorkommt.",
       "Ich programmiere seit etwa fünf Jahren. Die Theorie (Algorithmen, Systeme, die Mathematik darunter) habe ich an der Universität des Saarlandes gelernt; die Angewohnheit, Dinge wirklich fertigzustellen und auszuliefern, kam, nachdem ich nach Kaiserslautern gewechselt bin und Projekte bis zum Ende gebracht habe. Irgendwann hat es sich nicht mehr wie Studienstoff angefühlt, sondern wie das, was ich machen will.",
       "Auf der Softwareseite habe ich einen Marktplatz mit Java, Spring Boot und React vom Prototyp bis auf einen Kubernetes-Cluster mit echter CI/CD-Pipeline gebracht und einige REST-APIs von Grund auf geschrieben. Auf der KI-Seite baue ich mit LLMs, RAG und semantischer Suche (FAISS, Sentence-Transformers, lokale Modelle über Ollama) und verbinde sie zu Dingen, die auch außerhalb eines Notebooks funktionieren. Wenn ein neues Tool oder Paper erscheint, läuft bei mir meist bis zum Wochenende eine kleine Version davon.",
-      "Ich nutze täglich KI-Coding-Agents (Claude Code, Copilot, ChatGPT), um schnell von einer Idee zu einem lauffähigen Prototyp zu kommen. Meine beste Arbeit mache ich mit einem klaren Ziel und Freiraum für das Wie, ich eigne mir neue Technik schnell an, und ich suche eine Werkstudentenstelle oder ein Praktikum, in dem ich echte Dinge bauen und von Leuten lernen kann, die mehr ausgeliefert haben als ich.",
+      "Ich nutze täglich KI-Coding-Agents (Claude Code, Copilot, ChatGPT), um schnell von einer Idee zu einem lauffähigen Prototyp zu kommen. Meine beste Arbeit mache ich mit einem klaren Ziel und Freiraum für das Wie, ich eigne mir neue Technik schnell an, und ich suche ein Praktikum, in dem ich echte Dinge bauen und von Leuten lernen kann, die mehr ausgeliefert haben als ich.",
       "Abseits der Tastatur spiele ich viel Schach, bin so oft wie möglich draußen beim Wandern und entspanne mit Gaming und Musik. So denke ich Dinge durch und komme mit klarerem Kopf an den Bildschirm zurück.",
     ],
     facts: [
@@ -792,7 +792,7 @@ const de: Dict = {
   contact: {
     heading: "Kontakt aufnehmen",
     blurb:
-      "Werkstudentenstelle, Praktikum oder ein Projekt im Kopf? Schreib mir eine E-Mail; ich antworte meist innerhalb von ein paar Tagen.",
+      "Ein Praktikum oder ein Projekt im Kopf? Schreib mir eine E-Mail; ich antworte meist innerhalb von ein paar Tagen.",
   },
 };
 
